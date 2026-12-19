@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coco Beach · Cocina</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c1b20">
+<link rel="apple-touch-icon" href="../img/logo-mark-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--ink:#0c1b20;--sea:#2fc7c0;--sea-deep:#0f5560;--coral:#ff6f4f;--sand:#f4ece1;--sand2:#ebe0d1;--paper:#fbf7f1;--text:#1d2a2e;--muted:#6b7a7d;--line:rgba(12,27,32,.09);--gold:#c9a46a;
+  --serif:"Fraunces",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,sans-serif}
+html{background:var(--sand)}
+body{font-family:var(--sans);color:var(--text);background:var(--sand);max-width:640px;margin:0 auto;min-height:100vh;padding:0 16px 60px;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 4px 6px}
+header img{width:110px;height:auto;transform:translateX(8.5%)}
+header span{font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--serif);font-weight:300;font-size:30px;color:var(--ink);margin:10px 4px 2px}
+h1 em{font-style:italic;color:var(--sea-deep)}
+.sub{font-size:12px;color:var(--muted);margin:0 4px 16px}
+.card{background:var(--paper);border-radius:20px;padding:18px;margin-bottom:10px;box-shadow:0 2px 14px rgba(12,27,32,.05)}
+.dark{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.dark::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--sea),var(--coral))}
+.lbl{font-size:9px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.dark .lbl{color:var(--sea)}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;padding:15px;border-radius:16px;font-size:14px;font-weight:600;background:var(--sea-deep);color:#fff;margin-top:10px}
+.btn.light{background:var(--sand);color:var(--ink)}
+.pin{width:100%;font:inherit;font-size:28px;letter-spacing:.5em;text-align:center;padding:14px;border-radius:14px;border:1.5px solid transparent;background:var(--sand);color:var(--ink);outline:none}
+.pin:focus{border-color:var(--sea)}
+.err{color:#b4472e;font-size:13px;margin-top:10px;text-align:center}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.tab{padding:13px 6px;border-radius:14px;background:var(--paper);font-size:13px;font-weight:600;color:var(--ink);text-align:center;line-height:1.2}
+.tab small{display:block;font-size:10px;font-weight:500;color:var(--muted);margin-top:3px}
+.tab.on{background:var(--ink);color:#fff}
+.tab.on small{color:rgba(255,255,255,.6)}
+.big{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.big b{font-family:var(--serif);font-weight:300;font-size:46px;line-height:1}
+.big span{font-size:13px;color:rgba(255,255,255,.7)}
+.tot{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:14px}
+.tot:last-child{border-bottom:0}
+.tot b{font-size:16px;color:var(--sea);min-width:28px;text-align:right}
+.tot.main{font-weight:600;color:#fff}
+.tot.sub2{padding-left:16px;color:rgba(255,255,255,.75);font-size:13px}
+.slot{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:24px;font-weight:300;color:var(--ink);margin:18px 4px 8px}
+.slot small{font-family:var(--sans);font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.ord{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ord:first-child{padding-top:0}
+.ord:last-child{border-bottom:0;padding-bottom:0}
+.room{width:52px;height:52px;border-radius:14px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0}
+.room small{font-size:7.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--sea)}
+.room b{font-size:20px;font-weight:600;line-height:1.1}
+.ord .t{flex:1;min-width:0}
+.ord .t > b{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.ln{font-size:13.5px;line-height:1.5;padding:2px 0}
+.ln em{font-style:normal;font-weight:700;color:var(--sea-deep);margin-right:4px}
+.ln span{color:var(--muted)}
+.empty{text-align:center;color:var(--muted);font-size:13.5px;padding:16px 0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.meta{font-size:11px;color:var(--muted);text-align:center;margin-top:12px}
+@media print{body{background:#fff}.noprint{display:none!important}.card{box-shadow:none;border:1px solid #ddd}.dark{background:#fff;color:#000}.dark .lbl,.tot b{color:#000}.tot.sub2,.big span{color:#333}}
+</style>
+</head>
+<body>
+<header><img src="../img/logo-full-dark.png" alt="Coco Beach"><span>Cocina</span></header>
+<div id="app"></div>
+<script>
+/* Misma URL que usa la guest app (Apps Script de la hoja). */
+const API = "https://script.google.com/macros/s/AKfycbxxtJpdQFTAyFBBZr_mr2ChP28i7txfEZDD-Rx4upg-HzLx2vxTzD0MWnVDwx1egAD9/exec";
+const app = document.getElementById("app");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const gtToday = () => new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 10);
+const addDays = (s, n) => { const d = new Date(s + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const fmt = (s, o) => { const r = new Date(s + "T12:00:00Z").toLocaleDateString("es", { ...o, timeZone: "UTC" }); return r.charAt(0).toUpperCase() + r.slice(1); };
+let pin = "", date = addDays(gtToday(), 1), data = null, busy = false, err = "", stamp = "";
+try { pin = localStorage.getItem("cb-kitchen-pin") || ""; } catch (_) {}
+
+async function load() {
+  busy = true; err = ""; draw();
+  try {
+    const r = await fetch(API, { method: "POST", body: JSON.stringify({ action: "bf_kitchen", pin, date }) }).then(r => r.json());
+    busy = false;
+    if (!r.ok) {
+      if (r.error === "auth" || r.error === "wait") { pin = ""; try { localStorage.removeItem("cb-kitchen-pin"); } catch (_) {} }
+      err = r.error === "auth" ? "PIN incorrecto." : r.error === "wait" ? "Demasiados intentos. Espera 10 minutos." : "No se pudo cargar. Inténtalo de nuevo.";
+      data = null; return draw();
+    }
+    try { localStorage.setItem("cb-kitchen-pin", pin); } catch (_) {}
+    data = r; stamp = new Date().toLocaleTimeString("es", { hour: "2-digit", minute: "2-digit" });
+  } catch (_) { busy = false; err = "Sin conexión. Inténtalo de nuevo."; }
+  draw();
+}
+
+function login() {
+  app.innerHTML = `<h1>Pedidos de <em>desayuno</em></h1><p class="sub">Acceso solo para el equipo</p>
+    <div class="card"><p class="lbl">PIN</p>
+      <input class="pin" id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="8" autofocus>
+      ${err ? `<p class="err">${esc(err)}</p>` : ""}
+      <button class="btn" id="go">${busy ? "Comprobando…" : "Entrar"}</button></div>`;
+  const i = document.getElementById("pin");
+  const go = () => { pin = i.value.trim(); if (pin) load(); };
+  document.getElementById("go").onclick = go;
+  i.onkeydown = e => { if (e.key === "Enter") go(); };
+}
+
+function draw() {
+  if (!pin || (!data && err && !busy)) return login();
+  const today = gtToday();
+  const days = [[today, "Hoy"], [addDays(today, 1), "Mañana"], [addDays(today, 2), "Pasado"]];
+  const rows = data && data.date === date ? data.rows : [];
+
+  // Resumen: total por plato y por combinación (p. ej. huevos estrellados tiernos)
+  const byDish = {}, byCombo = {};
+  rows.forEach(r => {
+    byDish[r.dishName] = (byDish[r.dishName] || 0) + 1;
+    if (r.opts) { const k = r.dishName + "|" + r.opts; byCombo[k] = (byCombo[k] || 0) + 1; }
+  });
+  const summary = Object.keys(byDish).sort().map(d => `<div class="tot main"><span>${esc(d)}</span><b>${byDish[d]}</b></div>` +
+    Object.keys(byCombo).filter(k => k.startsWith(d + "|")).sort().map(k => `<div class="tot sub2"><span>${esc(k.split("|")[1])}</span><b>${byCombo[k]}</b></div>`).join("")).join("");
+
+  // Pedidos por hora, agrupando platos iguales de la misma habitación
+  const slots = {};
+  rows.forEach(r => {
+    const s = slots[r.time] || (slots[r.time] = {});
+    const key = r.id;
+    const o = s[key] || (s[key] = { room: r.room, name: r.name, lines: {} });
+    const lk = r.dishName + "|" + r.opts;
+    o.lines[lk] = (o.lines[lk] || 0) + 1;
+  });
+  const list = Object.keys(slots).sort().map(time => {
+    const orders = Object.values(slots[time]).sort((a, b) => a.room.localeCompare(b.room, "es", { numeric: true }));
+    const n = orders.reduce((s, o) => s + Object.values(o.lines).reduce((a, b) => a + b, 0), 0);
+    return `<p class="slot">${time}<small>${n} desayuno${n === 1 ? "" : "s"}</small></p><div class="card">${orders.map(o => `
+      <div class="ord"><div class="room"><small>Hab</small><b>${esc(o.room)}</b></div><div class="t"><b>${esc(o.name)}</b>
+        ${Object.entries(o.lines).map(([k, q]) => { const [d, op] = k.split("|"); return `<div class="ln"><em>${q} ×</em>${esc(d)}${op ? ` <span>· ${esc(op)}</span>` : ""}</div>`; }).join("")}
+      </div></div>`).join("")}</div>`;
+  }).join("");
+
+  app.innerHTML = `<h1>Pedidos de <em>desayuno</em></h1><p class="sub">${fmt(date, { weekday: "long", day: "numeric", month: "long" })}${date === addDays(today, 1) ? ` · pedidos cerrados a las ${data ? data.cutoff : 20}:00 de hoy` : ""}</p>
+    <div class="tabs noprint">${days.map(([d, l]) => `<button class="tab${d === date ? " on" : ""}" data-d="${d}">${l}<small>${fmt(d, { weekday: "short", day: "numeric" })}</small></button>`).join("")}</div>
+    ${busy && !rows.length ? `<div class="card"><p class="empty">Cargando…</p></div>` : `
+    <div class="card dark"><p class="lbl">Resumen</p>
+      <div class="big"><b>${rows.length}</b><span>desayuno${rows.length === 1 ? "" : "s"} en total</span></div>
+      ${summary || `<p class="empty" style="color:rgba(255,255,255,.6)">Todavía no hay pedidos para este día.</p>`}</div>
+    ${list}`}
+    ${err ? `<p class="err">${esc(err)}</p>` : ""}
+    <div class="row2 noprint"><button class="btn" id="re">${busy ? "Actualizando…" : "Actualizar"}</button><button class="btn light" id="pr">Imprimir</button></div>
+    <p class="meta noprint">${stamp ? "Actualizado a las " + stamp + " · " : ""}<button id="out" style="text-decoration:underline">Salir</button></p>`;
+  document.querySelectorAll("[data-d]").forEach(b => b.onclick = () => { date = b.dataset.d; data = null; load(); });
+  document.getElementById("re").onclick = load;
+  document.getElementById("pr").onclick = () => print();
+  document.getElementById("out").onclick = () => { pin = ""; data = null; err = ""; try { localStorage.removeItem("cb-kitchen-pin"); } catch (_) {} login(); };
+}
+
+if (pin) load(); else login();
+setInterval(() => { if (pin && data && !busy && document.visibilityState === "visible") load(); }, 120000);
+</script>
+</body>
+</html>

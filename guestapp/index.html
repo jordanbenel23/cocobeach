@@ -209,6 +209,67 @@ footer img{width:150px;height:auto;opacity:.85;display:block;margin:6px auto 16p
 .cartbar .go{display:flex;align-items:center;gap:6px;color:var(--sea)}
 .cartbar svg.i{width:16px;height:16px}
 body.has-cart .fab{display:none}
+/* desayunos */
+.bfp{aspect-ratio:16/8}
+.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.seg.dates{grid-template-columns:repeat(4,1fr)}
+.seg.times{grid-template-columns:repeat(4,1fr)}
+.pill{padding:13px 6px;border-radius:14px;background:var(--sand);font-size:13px;font-weight:600;color:var(--ink);text-align:center;line-height:1.2;transition:background .15s,color .15s,transform .15s}
+.pill:active{transform:scale(.96)}
+.pill small{display:block;font-size:10px;font-weight:500;color:var(--muted);margin-top:3px}
+.pill.on{background:var(--ink);color:#fff}
+.pill.on small{color:rgba(255,255,255,.6)}
+.pill:disabled{opacity:.35;cursor:default}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.dish{display:flex;flex-direction:column;text-align:left;background:#fff;border-radius:18px;overflow:hidden;border:2px solid var(--line);padding-bottom:12px;transition:border-color .2s,box-shadow .2s}
+.dish.on{border-color:var(--sea);box-shadow:0 0 0 3px rgba(47,199,192,.18)}
+.dimg{position:relative;display:block;aspect-ratio:4/3;background:var(--sand2)}
+.dimg img{width:100%;height:100%;object-fit:cover;display:block}
+.dish .ck{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;background:var(--sea);color:var(--ink);display:none;place-items:center}
+.dish .ck svg.i{width:16px;height:16px;stroke-width:2.4}
+.dish.on .ck{display:grid}
+.dish b{font-family:var(--serif);font-weight:400;font-size:19px;color:var(--ink);padding:10px 12px 2px}
+.dish small{font-size:11.5px;line-height:1.45;color:var(--muted);padding:0 12px}
+.optq{font-size:13px;font-weight:600;color:var(--ink);margin:16px 2px 8px}
+.phead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.bfdel{font-size:11.5px;font-weight:600;color:var(--coral);padding:2px 0 10px}
+.pname{font-size:12px;font-weight:600;color:var(--muted);margin:-4px 2px 10px}
+.bfadd{margin:0 0 10px}
+.bfields{display:grid;grid-template-columns:1.4fr .9fr;gap:8px}
+.bfields label{display:block;font-size:8.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.bfields input,.bfields select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--sand);border:1.5px solid transparent;border-radius:12px;padding:12px;outline:none;-webkit-appearance:none;appearance:none}
+.bfields input:focus,.bfields select:focus{border-color:var(--sea)}
+.btn:disabled{opacity:.6}
+.bfo{padding:13px 0;border-bottom:1px solid var(--line)}
+.bfo:first-of-type{padding-top:0}
+.bfo:last-child{border-bottom:0;padding-bottom:0}
+.bfo-h{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bfo-h b{font-size:14px;font-weight:600;color:var(--ink)}
+.bfo-h span{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--sea-deep)}
+.bfo-h svg.i{width:15px;height:15px}
+.bfo small{font-size:11.5px;color:var(--muted)}
+.bfo ul{list-style:none;margin:8px 0 0}
+.bfo li{font-size:13px;line-height:1.5;color:var(--text);padding:2px 0}
+.bfo li b{font-weight:600;color:var(--ink)}
+.bfo-a{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.bfo-a button{padding:11px;border-radius:12px;background:var(--sand);font-size:12.5px;font-weight:600;color:var(--ink)}
+.bfo-a button.x{background:rgba(255,111,79,.1);color:#b4472e}
+.bfo-l{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--muted);margin-top:8px}
+.bfo-l svg.i{width:15px;height:15px}
+.bfdone{text-align:center;padding-top:26px}
+.bfok{width:58px;height:58px;border-radius:50%;background:var(--sea);color:var(--ink);display:grid;place-items:center;margin:0 auto 14px}
+.bfok svg.i{width:28px;height:28px;stroke-width:2.2}
+.bfh{font-family:var(--serif);font-weight:300;font-size:28px;line-height:1.15;margin-bottom:6px}
+.bfsum{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0 10px;text-align:left}
+.bfsum div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:11px 13px}
+.bfsum small{display:block;font-size:8.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:3px}
+.bfsum b{font-size:14px;font-weight:600}
+.bflines{text-align:left;margin-bottom:6px}
+.bflines div{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.bflines span{width:22px;height:22px;border-radius:50%;background:rgba(47,199,192,.16);color:var(--sea);font-size:11px;font-weight:600;display:grid;place-items:center;flex-shrink:0}
+.bflines p{font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.8)}
+.bflines p b{color:#fff;font-weight:600}
+@media (max-width:360px){.seg.dates,.seg.times{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:360px){.title{font-size:31px}.chip b{font-size:17px}.tile span{font-size:9.5px}}
 @media (prefers-reduced-motion:reduce){.sec{animation:none}}
 </style>
@@ -303,6 +364,8 @@ body.has-cart .fab{display:none}
   <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 2.5h4M10.5 2.5v3.2c0 .8-.4 1.4-1 2-1.2 1-2 2.3-2 3.8V20a1.5 1.5 0 0 0 1.5 1.5h6a1.5 1.5 0 0 0 1.5-1.5v-8.5c0-1.5-.8-2.8-2-3.8-.6-.6-1-1.2-1-2V2.5"/><path d="M7.5 13h9"/></symbol>
   <symbol id="i-minus" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
   <symbol id="i-add" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16M8 3.5c-.6.8-.6 1.7 0 2.5M12 3.5c-.6.8-.6 1.7 0 2.5M3 21.5h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8L4 20Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2L9 9.5Z"/></symbol>
 </svg>
 
@@ -340,7 +403,7 @@ const SOS = [
 ];
 const NAV = [
   ["arrive","key"],["wifi","wifi"],["rules","rules"],["night","moon"],["amen","palm"],["house","home"],
-  ["surf","wave"],["act","compass"],["food","food"],["local","pin"],["ride","car"],["contact","chat"],["fridge","bag"]
+  ["surf","wave"],["act","compass"],["food","food"],["local","pin"],["ride","car"],["contact","chat"],["bfast","coffee"],["fridge","bag"]
 ];
 /* Nevera: los precios y cantidades se leen del Google Sheets.
    Si no se puede leer (sin conexión o sin compartir), se usa esta lista. */
@@ -701,7 +764,7 @@ function render() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach(el => { el.textContent = get(el.dataset.t); });
   document.getElementById("langs").innerHTML = LANGS.map(l => `<button class="lang${l === lang ? " on" : ""}" data-l="${l}" type="button">${l.toUpperCase()}</button>`).join("");
-  document.getElementById("nav").innerHTML = NAV.map(([k, i]) => `<button class="tile${k === "fridge" ? " wide" : ""}${k === current ? " on" : ""}" data-s="${k}" type="button"><span class="ic">${ic(i)}</span><span>${t.nav[k]}</span></button>`).join("");
+  document.getElementById("nav").innerHTML = NAV.map(([k, i]) => `<button class="tile${k === "fridge" || k === "bfast" ? " wide" : ""}${k === current ? " on" : ""}" data-s="${k}" type="button"><span class="ic">${ic(i)}</span><span>${t.nav[k]}</span></button>`).join("");
 
   const a = t.arrive, w = t.wifi, r = t.rules, n = t.night, am = t.amen, hs = t.house, s = t.surf, ac = t.act, f = t.food, lo = t.local, ri = t.ride, c = t.contact;
   const S = {};
@@ -756,6 +819,7 @@ function render() {
       <div class="btns2" style="grid-template-columns:1fr 1fr 1fr"><a class="btn light" href="${REVIEW.google}" ${ext}>Google</a><a class="btn light" href="${REVIEW.airbnb}" ${ext}>Airbnb</a><a class="btn light" href="${REVIEW.booking}" ${ext}>Booking</a></div></div>`;
 
   S.fridge = fridgeHTML();
+  S.bfast = bfHTML();
   document.getElementById("main").innerHTML = NAV.map(([k]) => `<section class="sec${k === current ? " on" : ""}" id="s-${k}">${S[k]}</section>`).join("");
   renderCartBar();
 }
@@ -888,6 +952,7 @@ function show(k, scroll) {
   try { history.replaceState(null, "", "#" + k); } catch (e) {}
   renderCartBar();
   if (k === "fridge") loadFridge();
+  if (k === "bfast") loadMine();
   if (scroll) document.getElementById("main").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
@@ -915,6 +980,404 @@ const saveOrder = () => { try { localStorage.setItem("cb-order", JSON.stringify(
 document.addEventListener("change", e => { if (e.target.id === "fRoom") { order.room = e.target.value; saveOrder(); const n = document.getElementById("fNeed"); if (n && order.room) n.hidden = true; } });
 document.addEventListener("input", e => { if (e.target.id === "fName") { order.name = e.target.value; saveOrder(); } });
 
+/* ===================== Desayunos =====================
+   Para añadir o quitar platos, cambiar horarios o la hora límite, edita solo BREAKFAST.
+   - Un plato nuevo: copia un bloque de "dishes" y cambia id, foto, nombre y descripción.
+   - "options": preguntas del plato. "when" hace que una pregunta solo salga si otra
+     tiene cierta respuesta (p. ej. el punto solo si los huevos son estrellados).
+   - "kitchen": cómo se llama la pregunta en la vista de cocina.
+   La hora límite también está en el Apps Script (CORTE_HORA): cámbiala en los dos sitios. */
+const BREAKFAST = {
+  cutoff: 20,                                      // se pide hasta las 20:00 del día anterior
+  daysAhead: 7,                                    // días que se pueden elegir
+  times: { from: "07:00", to: "10:00", every: 30 }, // franjas de servicio
+  maxPeople: 6,                                    // desayunos por pedido
+  photo: "../img/desayunos/cafe.webp",
+  dishes: [
+    {
+      id: "chapin", photo: "../img/desayunos/chapin.webp",
+      name: { es: "Chapín", en: "Chapín", pt: "Chapín", fr: "Chapín", de: "Chapín", nl: "Chapín", ru: "Чапин" },
+      desc: { es: "Frijoles, chirmol, tortillas y huevos a tu gusto.", en: "Beans, chirmol (Guatemalan tomato salsa), tortillas and eggs your way.", pt: "Feijão, chirmol (molho de tomate guatemalteco), tortilhas e ovos do seu jeito.", fr: "Haricots, chirmol (sauce tomate guatémaltèque), tortillas et œufs à votre goût.", de: "Bohnen, Chirmol (guatemaltekische Tomatensalsa), Tortillas und Eier nach Wahl.", nl: "Bonen, chirmol (Guatemalteekse tomatensalsa), tortilla's en eieren naar keuze.", ru: "Фасоль, чирмоль (гватемальский томатный соус), тортильи и яйца на ваш вкус." },
+      options: [
+        { id: "huevos", kitchen: "Huevos",
+          label: { es: "¿Cómo quieres los huevos?", en: "How would you like your eggs?", pt: "Como prefere os ovos?", fr: "Comment voulez-vous vos œufs ?", de: "Wie möchten Sie Ihre Eier?", nl: "Hoe wilt u uw eieren?", ru: "Как приготовить яйца?" },
+          choices: [
+            { id: "revueltos", label: { es: "Revueltos", en: "Scrambled", pt: "Mexidos", fr: "Brouillés", de: "Rührei", nl: "Roerei", ru: "Болтунья" } },
+            { id: "estrellados", label: { es: "Estrellados", en: "Fried", pt: "Estrelados", fr: "Au plat", de: "Spiegelei", nl: "Spiegelei", ru: "Глазунья" } }
+          ] },
+        { id: "punto", kitchen: "Punto", when: { huevos: "estrellados" },
+          label: { es: "¿Cómo te gusta la yema?", en: "How do you like the yolk?", pt: "Como gosta da gema?", fr: "Comment aimez-vous le jaune ?", de: "Wie mögen Sie das Eigelb?", nl: "Hoe wilt u de dooier?", ru: "Какой желток?" },
+          choices: [
+            { id: "tiernos", label: { es: "Tiernos", en: "Runny", pt: "Mole", fr: "Coulant", de: "Weich", nl: "Zacht", ru: "Жидкий" } },
+            { id: "bien-cocidos", label: { es: "Bien cocidos", en: "Well done", pt: "Bem passados", fr: "Bien cuits", de: "Durch", nl: "Goed gaar", ru: "Твёрдый" } }
+          ] }
+      ]
+    },
+    {
+      id: "panqueques", photo: "../img/desayunos/panqueques.webp",
+      name: { es: "Panqueques", en: "Pancakes", pt: "Panquecas", fr: "Pancakes", de: "Pancakes", nl: "Pannenkoekjes", ru: "Панкейки" },
+      desc: { es: "4 panqueques pequeños con miel.", en: "4 small pancakes with honey.", pt: "4 panquecas pequenas com mel.", fr: "4 petits pancakes au miel.", de: "4 kleine Pancakes mit Honig.", nl: "4 kleine pannenkoekjes met honing.", ru: "4 маленьких панкейка с мёдом." },
+      options: []
+    }
+  ]
+};
+
+const BF_T = {
+  es: { nav: "Desayunos", h: "Tu <em>desayuno</em>", sub: "Pídelo hoy y mañana despiertas con todo listo", incl: "Siempre incluido",
+    intro: "Todos nuestros desayunos se sirven con fruta de temporada y café.",
+    rule: "Pide antes de las {h} del día anterior. Hasta esa hora puedes modificar o cancelar tu pedido.",
+    mine: "Tus desayunos", s1: "¿Para qué día?", tomorrow: "Mañana",
+    closed: "Los pedidos para mañana cerraron a las {h}. Puedes pedir a partir de pasado mañana. ¡Que descanses!",
+    s2: "¿Qué te apetece?", person: "Desayuno {n}", add: "Añadir desayuno para otra persona", remove: "Quitar",
+    s3: "¿A qué hora te lo servimos?", s4: "Tus datos", name: "Nombre", room: "Habitación", pick: "Elige",
+    send: "Confirmar pedido", save: "Guardar cambios", discard: "Descartar cambios", sending: "Enviando…",
+    editing: "Estás modificando tu desayuno del {d}.",
+    need: { date: "Elige el día.", dish: "Elige un desayuno para cada persona.", opt: "Indica cómo quieres los huevos.", time: "Elige la hora.", you: "Escribe tu nombre y elige tu habitación." },
+    err: "No pudimos enviar tu pedido. Revisa la conexión e inténtalo de nuevo, o escríbenos por WhatsApp.",
+    late: "La hora límite para ese día ya pasó. Elige otro día o escríbenos por WhatsApp.",
+    done: "¡Pedido confirmado!", updated: "¡Cambios guardados!", doneD: "Lo tendremos listo a la hora que elegiste. Que descanses.",
+    date: "Día", time: "Hora", qty: "{n} desayunos",
+    edit: "Modificar", cancel: "Cancelar", cancelQ: "¿Seguro que quieres cancelar este desayuno?", cancelled: "Tu pedido se canceló.",
+    locked: "En preparación: ya no se puede cambiar", another: "Pedir otro desayuno", back: "Ver mis desayunos" },
+  en: { nav: "Breakfast", h: "Your <em>breakfast</em>", sub: "Order today and wake up to everything ready", incl: "Always included",
+    intro: "All our breakfasts are served with seasonal fruit and coffee.",
+    rule: "Order before {h} the day before. Until then you can change or cancel your order.",
+    mine: "Your breakfasts", s1: "Which day?", tomorrow: "Tomorrow",
+    closed: "Orders for tomorrow closed at {h}. You can order from the day after tomorrow. Sleep well!",
+    s2: "What would you like?", person: "Breakfast {n}", add: "Add breakfast for another person", remove: "Remove",
+    s3: "What time should we serve it?", s4: "Your details", name: "Name", room: "Room", pick: "Choose",
+    send: "Confirm order", save: "Save changes", discard: "Discard changes", sending: "Sending…",
+    editing: "You are changing your breakfast for {d}.",
+    need: { date: "Choose the day.", dish: "Choose a breakfast for each person.", opt: "Tell us how you'd like your eggs.", time: "Choose the time.", you: "Enter your name and choose your room." },
+    err: "We couldn't send your order. Check your connection and try again, or message us on WhatsApp.",
+    late: "The deadline for that day has passed. Choose another day or message us on WhatsApp.",
+    done: "Order confirmed!", updated: "Changes saved!", doneD: "It will be ready at the time you chose. Rest well.",
+    date: "Day", time: "Time", qty: "{n} breakfasts",
+    edit: "Change", cancel: "Cancel", cancelQ: "Are you sure you want to cancel this breakfast?", cancelled: "Your order was cancelled.",
+    locked: "Being prepared: it can no longer be changed", another: "Order another breakfast", back: "See my breakfasts" },
+  pt: { nav: "Café da manhã", h: "O seu <em>café da manhã</em>", sub: "Peça hoje e acorde amanhã com tudo pronto", incl: "Sempre incluído",
+    intro: "Todos os nossos cafés da manhã são servidos com fruta da estação e café.",
+    rule: "Peça antes das {h} do dia anterior. Até essa hora pode alterar ou cancelar o seu pedido.",
+    mine: "Os seus cafés da manhã", s1: "Para que dia?", tomorrow: "Amanhã",
+    closed: "Os pedidos para amanhã fecharam às {h}. Pode pedir a partir de depois de amanhã. Bom descanso!",
+    s2: "O que lhe apetece?", person: "Café da manhã {n}", add: "Adicionar café da manhã para outra pessoa", remove: "Remover",
+    s3: "A que horas servimos?", s4: "Os seus dados", name: "Nome", room: "Quarto", pick: "Escolha",
+    send: "Confirmar pedido", save: "Guardar alterações", discard: "Descartar alterações", sending: "A enviar…",
+    editing: "Está a alterar o seu café da manhã de {d}.",
+    need: { date: "Escolha o dia.", dish: "Escolha um café da manhã para cada pessoa.", opt: "Indique como prefere os ovos.", time: "Escolha a hora.", you: "Escreva o seu nome e escolha o quarto." },
+    err: "Não conseguimos enviar o seu pedido. Verifique a ligação e tente de novo, ou escreva-nos pelo WhatsApp.",
+    late: "O prazo para esse dia já passou. Escolha outro dia ou escreva-nos pelo WhatsApp.",
+    done: "Pedido confirmado!", updated: "Alterações guardadas!", doneD: "Estará pronto à hora que escolheu. Bom descanso.",
+    date: "Dia", time: "Hora", qty: "{n} cafés da manhã",
+    edit: "Alterar", cancel: "Cancelar", cancelQ: "Tem a certeza de que quer cancelar este café da manhã?", cancelled: "O seu pedido foi cancelado.",
+    locked: "Em preparação: já não pode ser alterado", another: "Pedir outro café da manhã", back: "Ver os meus cafés da manhã" },
+  fr: { nav: "Petit-déjeuner", h: "Votre <em>petit-déjeuner</em>", sub: "Commandez aujourd'hui, réveillez-vous demain avec tout prêt", incl: "Toujours inclus",
+    intro: "Tous nos petits-déjeuners sont servis avec des fruits de saison et du café.",
+    rule: "Commandez avant {h} la veille. Jusqu'à cette heure, vous pouvez modifier ou annuler votre commande.",
+    mine: "Vos petits-déjeuners", s1: "Pour quel jour ?", tomorrow: "Demain",
+    closed: "Les commandes pour demain ont fermé à {h}. Vous pouvez commander à partir d'après-demain. Bonne nuit !",
+    s2: "Qu'est-ce qui vous ferait plaisir ?", person: "Petit-déjeuner {n}", add: "Ajouter un petit-déjeuner pour une autre personne", remove: "Retirer",
+    s3: "À quelle heure le servons-nous ?", s4: "Vos coordonnées", name: "Nom", room: "Chambre", pick: "Choisir",
+    send: "Confirmer la commande", save: "Enregistrer", discard: "Annuler les modifications", sending: "Envoi…",
+    editing: "Vous modifiez votre petit-déjeuner du {d}.",
+    need: { date: "Choisissez le jour.", dish: "Choisissez un petit-déjeuner pour chaque personne.", opt: "Indiquez comment vous voulez vos œufs.", time: "Choisissez l'heure.", you: "Indiquez votre nom et choisissez votre chambre." },
+    err: "Nous n'avons pas pu envoyer votre commande. Vérifiez la connexion et réessayez, ou écrivez-nous sur WhatsApp.",
+    late: "L'heure limite pour ce jour est passée. Choisissez un autre jour ou écrivez-nous sur WhatsApp.",
+    done: "Commande confirmée !", updated: "Modifications enregistrées !", doneD: "Tout sera prêt à l'heure choisie. Reposez-vous bien.",
+    date: "Jour", time: "Heure", qty: "{n} petits-déjeuners",
+    edit: "Modifier", cancel: "Annuler", cancelQ: "Voulez-vous vraiment annuler ce petit-déjeuner ?", cancelled: "Votre commande a été annulée.",
+    locked: "En préparation : modification impossible", another: "Commander un autre petit-déjeuner", back: "Voir mes petits-déjeuners" },
+  de: { nav: "Frühstück", h: "Ihr <em>Frühstück</em>", sub: "Heute bestellen, morgen ist alles bereit", incl: "Immer inklusive",
+    intro: "Alle unsere Frühstücke werden mit Obst der Saison und Kaffee serviert.",
+    rule: "Bestellen Sie bis {h} Uhr am Vortag. Bis dahin können Sie Ihre Bestellung ändern oder stornieren.",
+    mine: "Ihre Frühstücke", s1: "Für welchen Tag?", tomorrow: "Morgen",
+    closed: "Bestellungen für morgen waren bis {h} Uhr möglich. Sie können ab übermorgen bestellen. Schlafen Sie gut!",
+    s2: "Worauf haben Sie Lust?", person: "Frühstück {n}", add: "Frühstück für eine weitere Person", remove: "Entfernen",
+    s3: "Um wie viel Uhr servieren wir?", s4: "Ihre Angaben", name: "Name", room: "Zimmer", pick: "Wählen",
+    send: "Bestellung bestätigen", save: "Änderungen speichern", discard: "Änderungen verwerfen", sending: "Wird gesendet…",
+    editing: "Sie ändern Ihr Frühstück für {d}.",
+    need: { date: "Wählen Sie den Tag.", dish: "Wählen Sie für jede Person ein Frühstück.", opt: "Sagen Sie uns, wie Sie Ihre Eier möchten.", time: "Wählen Sie die Uhrzeit.", you: "Geben Sie Ihren Namen ein und wählen Sie Ihr Zimmer." },
+    err: "Ihre Bestellung konnte nicht gesendet werden. Prüfen Sie die Verbindung und versuchen Sie es erneut oder schreiben Sie uns per WhatsApp.",
+    late: "Die Frist für diesen Tag ist vorbei. Wählen Sie einen anderen Tag oder schreiben Sie uns per WhatsApp.",
+    done: "Bestellung bestätigt!", updated: "Änderungen gespeichert!", doneD: "Zur gewählten Uhrzeit ist alles bereit. Erholen Sie sich gut.",
+    date: "Tag", time: "Uhrzeit", qty: "{n} Frühstücke",
+    edit: "Ändern", cancel: "Stornieren", cancelQ: "Möchten Sie dieses Frühstück wirklich stornieren?", cancelled: "Ihre Bestellung wurde storniert.",
+    locked: "In Vorbereitung: keine Änderung mehr möglich", another: "Weiteres Frühstück bestellen", back: "Meine Frühstücke" },
+  nl: { nav: "Ontbijt", h: "Uw <em>ontbijt</em>", sub: "Vandaag bestellen, morgen staat alles klaar", incl: "Altijd inbegrepen",
+    intro: "Al onze ontbijten worden geserveerd met seizoensfruit en koffie.",
+    rule: "Bestel vóór {h} uur de dag ervoor. Tot dan kunt u uw bestelling wijzigen of annuleren.",
+    mine: "Uw ontbijten", s1: "Voor welke dag?", tomorrow: "Morgen",
+    closed: "Bestellen voor morgen kon tot {h} uur. U kunt bestellen vanaf overmorgen. Slaap lekker!",
+    s2: "Waar heeft u zin in?", person: "Ontbijt {n}", add: "Ontbijt voor nog iemand toevoegen", remove: "Verwijderen",
+    s3: "Hoe laat serveren we het?", s4: "Uw gegevens", name: "Naam", room: "Kamer", pick: "Kies",
+    send: "Bestelling bevestigen", save: "Wijzigingen opslaan", discard: "Wijzigingen negeren", sending: "Verzenden…",
+    editing: "U wijzigt uw ontbijt van {d}.",
+    need: { date: "Kies de dag.", dish: "Kies een ontbijt voor iedere persoon.", opt: "Laat ons weten hoe u uw eieren wilt.", time: "Kies het tijdstip.", you: "Vul uw naam in en kies uw kamer." },
+    err: "We konden uw bestelling niet verzenden. Controleer de verbinding en probeer het opnieuw, of stuur ons een WhatsApp.",
+    late: "De deadline voor die dag is verstreken. Kies een andere dag of stuur ons een WhatsApp.",
+    done: "Bestelling bevestigd!", updated: "Wijzigingen opgeslagen!", doneD: "Het staat klaar op het gekozen tijdstip. Rust lekker uit.",
+    date: "Dag", time: "Tijd", qty: "{n} ontbijten",
+    edit: "Wijzigen", cancel: "Annuleren", cancelQ: "Weet u zeker dat u dit ontbijt wilt annuleren?", cancelled: "Uw bestelling is geannuleerd.",
+    locked: "Wordt bereid: wijzigen kan niet meer", another: "Nog een ontbijt bestellen", back: "Mijn ontbijten bekijken" },
+  ru: { nav: "Завтрак", h: "Ваш <em>завтрак</em>", sub: "Закажите сегодня — завтра всё будет готово", incl: "Всегда включено",
+    intro: "Все завтраки подаются с сезонными фруктами и кофе.",
+    rule: "Заказывайте до {h} накануне. До этого времени заказ можно изменить или отменить.",
+    mine: "Ваши завтраки", s1: "На какой день?", tomorrow: "Завтра",
+    closed: "Заказы на завтра принимались до {h}. Можно заказать на послезавтра и далее. Спокойной ночи!",
+    s2: "Что вы хотите?", person: "Завтрак {n}", add: "Добавить завтрак для ещё одного гостя", remove: "Убрать",
+    s3: "Во сколько подать?", s4: "Ваши данные", name: "Имя", room: "Номер", pick: "Выбрать",
+    send: "Подтвердить заказ", save: "Сохранить изменения", discard: "Отменить изменения", sending: "Отправка…",
+    editing: "Вы изменяете завтрак на {d}.",
+    need: { date: "Выберите день.", dish: "Выберите завтрак для каждого гостя.", opt: "Укажите, как приготовить яйца.", time: "Выберите время.", you: "Введите имя и выберите номер." },
+    err: "Не удалось отправить заказ. Проверьте подключение и попробуйте снова или напишите нам в WhatsApp.",
+    late: "Время для заказа на этот день истекло. Выберите другой день или напишите нам в WhatsApp.",
+    done: "Заказ подтверждён!", updated: "Изменения сохранены!", doneD: "Всё будет готово к выбранному времени. Хорошего отдыха.",
+    date: "День", time: "Время", qty: "Завтраков: {n}",
+    edit: "Изменить", cancel: "Отменить", cancelQ: "Точно отменить этот завтрак?", cancelled: "Заказ отменён.",
+    locked: "Готовится: изменить уже нельзя", another: "Заказать ещё завтрак", back: "Мои завтраки" }
+};
+LANGS.forEach(l => { T[l].nav.bfast = (BF_T[l] || BF_T.es).nav; });
+
+const L = o => (o && (o[lang] || o.es)) || "";
+const bt = () => BF_T[lang] || BF_T.es;
+const bf = { token: "", orders: [], view: "form", editing: null, date: "", time: "", people: [{ dish: "", opts: {} }],
+  room: "", name: "", busy: false, msg: null, last: null };
+
+function bfToken() {
+  if (bf.token) return bf.token;
+  try { bf.token = localStorage.getItem("cb-bf-token") || ""; } catch (_) {}
+  if (!/^[a-z0-9]{16,40}$/.test(bf.token)) {
+    const a = new Uint8Array(12); (window.crypto || {}).getRandomValues ? crypto.getRandomValues(a) : a.forEach((_, i) => a[i] = Math.random() * 256);
+    bf.token = [...a].map(x => x.toString(16).padStart(2, "0")).join("");
+    try { localStorage.setItem("cb-bf-token", bf.token); } catch (_) {}
+  }
+  return bf.token;
+}
+
+// Hora de Guatemala (UTC−6 todo el año)
+const gtNow = () => { const d = new Date(Date.now() - 6 * 3600e3); return { today: d.toISOString().slice(0, 10), hour: d.getUTCHours() }; };
+const addDays = (s, n) => { const d = new Date(s + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const cutoffLabel = () => `${BREAKFAST.cutoff}:00`;
+function bfOpen(date) {
+  const n = gtNow(), tom = addDays(n.today, 1);
+  if (!date || date < tom) return false;
+  return date === tom ? n.hour < BREAKFAST.cutoff : true;
+}
+function bfDates() {
+  const tom = addDays(gtNow().today, 1);
+  return Array.from({ length: BREAKFAST.daysAhead }, (_, i) => addDays(tom, i));
+}
+function bfTimes() {
+  const m = s => { const [h, mi] = s.split(":").map(Number); return h * 60 + mi; };
+  const out = [];
+  for (let t = m(BREAKFAST.times.from); t <= m(BREAKFAST.times.to); t += BREAKFAST.times.every)
+    out.push(String(Math.floor(t / 60)).padStart(2, "0") + ":" + String(t % 60).padStart(2, "0"));
+  return out;
+}
+function fmtDay(s, style) {
+  const d = new Date(s + "T12:00:00Z");
+  const o = style === "chip" ? { weekday: "short", day: "numeric" } : { weekday: "long", day: "numeric", month: "long" };
+  let r = d.toLocaleDateString(lang, { ...o, timeZone: "UTC" });
+  return r.charAt(0).toUpperCase() + r.slice(1);
+}
+const dishById = id => BREAKFAST.dishes.find(d => d.id === id);
+const visibleOpts = (dish, opts) => (dish ? dish.options : []).filter(o => !o.when || Object.entries(o.when).every(([k, v]) => opts[k] === v));
+const parseOpts = s => Object.fromEntries(String(s || "").split(";").filter(Boolean).map(x => x.split("=")));
+// "Estrellados · Tiernos" en el idioma del huésped
+function optsText(dish, opts, kitchen) {
+  return visibleOpts(dish, opts).map(o => {
+    const c = o.choices.find(c => c.id === opts[o.id]);
+    if (!c) return "";
+    return kitchen ? `${o.kitchen}: ${c.label.es}` : L(c.label);
+  }).filter(Boolean).join(kitchen ? " · " : ", ");
+}
+function itemLine(it) {
+  const dish = dishById(it.dish);
+  if (!dish) return esc(it.dishName + (it.opts ? " · " + it.opts : ""));
+  const o = optsText(dish, parseOpts(it.optIds));
+  return `<b>${esc(L(dish.name))}</b>${o ? ` · ${esc(o)}` : ""}`;
+}
+
+async function bfApi(payload) {
+  const r = await fetch(STOCK_URL, { method: "POST", body: JSON.stringify(payload) });
+  if (!r.ok) throw new Error("http " + r.status);
+  return r.json();
+}
+
+async function loadMine() {
+  try { const c = JSON.parse(localStorage.getItem("cb-bf-orders") || "null"); if (Array.isArray(c) && !bf.orders.length) bf.orders = c; } catch (_) {}
+  if (!bf.name && !bf.room) { bf.name = order.name || ""; bf.room = order.room || ""; }
+  renderBf();
+  try {
+    const r = await bfApi({ action: "bf_mine", token: bfToken() });
+    if (r.ok) { bf.orders = r.orders; try { localStorage.setItem("cb-bf-orders", JSON.stringify(r.orders)); } catch (_) {} renderBf(); }
+  } catch (_) {}
+}
+
+function bfReset() {
+  bf.editing = null; bf.date = ""; bf.time = ""; bf.people = [{ dish: "", opts: {} }]; bf.msg = null; bf.view = "form";
+}
+
+function bfHTML() {
+  const t = bt();
+  const top = head(t.h, t.sub) + `
+    <div class="photo bfp"><img src="${BREAKFAST.photo}" alt="" loading="lazy"></div>
+    <div class="card"><p class="lbl">${t.incl}</p><p class="p">${t.intro}</p>
+      <div class="note">${ic("clock")}<span>${t.rule.replace("{h}", cutoffLabel())}</span></div></div>`;
+
+  if (bf.view === "done" && bf.last) {
+    const o = bf.last;
+    return top + `<div class="card dark bfdone">
+      <div class="bfok">${ic("check")}</div>
+      <p class="bfh">${o.updated ? t.updated : t.done}</p><p class="p center">${t.doneD}</p>
+      <div class="bfsum">
+        <div><small>${t.date}</small><b>${fmtDay(o.date)}</b></div>
+        <div><small>${t.time}</small><b>${o.time}</b></div>
+        <div><small>${t.room}</small><b>${esc(o.room)}</b></div>
+        <div><small>${t.name}</small><b>${esc(o.name)}</b></div>
+      </div>
+      <div class="bflines">${o.items.map((it, i) => `<div><span>${i + 1}</span><p>${itemLine(it)}</p></div>`).join("")}</div>
+      <div class="btns2"><button class="btn light" type="button" data-bfedit="${esc(o.id)}">${t.edit}</button><button class="btn sea" type="button" data-bfnew>${t.another}</button></div>
+    </div>`;
+  }
+
+  const mine = !bf.editing && bf.orders.length ? `<div class="card"><p class="lbl">${t.mine}</p>${bf.orders.map(o => {
+    const open = bfOpen(o.date);
+    return `<div class="bfo">
+      <div class="bfo-h"><b>${fmtDay(o.date)}</b><span>${ic("clock")}${o.time}</span></div>
+      <small>${t.room} ${esc(o.room)} · ${esc(o.name)}</small>
+      <ul>${o.items.map(it => `<li>${itemLine(it)}</li>`).join("")}</ul>
+      ${open ? `<div class="bfo-a"><button type="button" data-bfedit="${esc(o.id)}">${t.edit}</button><button type="button" class="x" data-bfcancel="${esc(o.id)}">${t.cancel}</button></div>`
+        : `<p class="bfo-l">${ic("info")}${t.locked}</p>`}
+    </div>`;
+  }).join("")}</div>` : "";
+
+  const n = gtNow(), tom = addDays(n.today, 1), tomClosed = !bfOpen(tom);
+  const dates = bfDates();
+  const dayCard = `<div class="card"><p class="lbl">1 · ${t.s1}</p>
+    <div class="seg dates">${dates.map(d => {
+      const dis = !bfOpen(d);
+      return `<button type="button" class="pill${bf.date === d ? " on" : ""}" data-bfdate="${d}"${dis ? " disabled" : ""}>${d === tom ? t.tomorrow : fmtDay(d, "chip")}<small>${d === tom ? fmtDay(d, "chip") : "&nbsp;"}</small></button>`;
+    }).join("")}</div>
+    ${tomClosed ? `<div class="note">${ic("moon")}<span>${t.closed.replace("{h}", cutoffLabel())}</span></div>` : ""}</div>`;
+
+  const peopleCards = bf.people.map((p, pi) => {
+    const dish = dishById(p.dish);
+    return `<div class="card"><div class="phead"><p class="lbl">${pi === 0 ? "2 · " + t.s2 : t.person.replace("{n}", pi + 1)}</p>
+      ${bf.people.length > 1 ? `<button type="button" class="bfdel" data-bfdel="${pi}">${t.remove}</button>` : ""}</div>
+      ${pi === 0 && bf.people.length > 1 ? `<p class="pname">${t.person.replace("{n}", 1)}</p>` : ""}
+      <div class="dgrid">${BREAKFAST.dishes.map(d => `<button type="button" class="dish${p.dish === d.id ? " on" : ""}" data-bfdish="${pi}|${d.id}">
+        <span class="dimg"><img src="${d.photo}" alt="" loading="lazy"><span class="ck">${ic("check")}</span></span>
+        <b>${esc(L(d.name))}</b><small>${esc(L(d.desc))}</small></button>`).join("")}</div>
+      ${visibleOpts(dish, p.opts).map(o => `<p class="optq">${esc(L(o.label))}</p>
+        <div class="seg">${o.choices.map(c => `<button type="button" class="pill${p.opts[o.id] === c.id ? " on" : ""}" data-bfopt="${pi}|${o.id}|${c.id}">${esc(L(c.label))}</button>`).join("")}</div>`).join("")}
+    </div>`;
+  }).join("") + (bf.people.length < BREAKFAST.maxPeople ? `<button type="button" class="btn light bfadd" data-bfadd>${ic("add")}${t.add}</button>` : "");
+
+  const timeCard = `<div class="card"><p class="lbl">3 · ${t.s3}</p>
+    <div class="seg times">${bfTimes().map(h => `<button type="button" class="pill${bf.time === h ? " on" : ""}" data-bftime="${h}">${h}</button>`).join("")}</div></div>`;
+
+  const youCard = `<div class="card"><p class="lbl">4 · ${t.s4}</p>
+    <div class="bfields"><div><label for="bfName">${t.name}</label><input id="bfName" type="text" autocomplete="given-name" maxlength="40" value="${esc(bf.name)}"></div>
+      <div><label for="bfRoom">${t.room}</label><select id="bfRoom"><option value="">${t.pick}</option>${ROOMS.map(r => `<option${r === bf.room ? " selected" : ""}>${r}</option>`).join("")}</select></div></div>
+    ${bf.msg ? `<div class="note ${bf.msg.ok ? "" : "warn"}" id="bfMsg">${ic(bf.msg.ok ? "check" : "warn")}<span>${bf.msg.text}</span></div>` : ""}
+    <button class="btn sea bfsend" type="button" id="bfSend"${bf.busy ? " disabled" : ""}>${bf.busy ? t.sending : (bf.editing ? t.save : t.send)}</button>
+    ${bf.editing ? `<button class="btn light" type="button" id="bfDiscard">${t.discard}</button>` : ""}</div>`;
+
+  const editNote = bf.editing ? `<div class="note">${ic("info")}<span>${t.editing.replace("{d}", fmtDay(bf.date))}</span></div>` : "";
+  return top + mine + editNote + dayCard + peopleCards + timeCard + youCard;
+}
+
+function renderBf() {
+  const sec = document.getElementById("s-bfast");
+  if (sec) sec.innerHTML = bfHTML();
+}
+
+function bfFlash(text, ok) {
+  bf.msg = { text, ok };
+  renderBf();
+  const m = document.getElementById("bfMsg");
+  if (m) m.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+async function bfSend() {
+  const t = bt();
+  if (bf.busy) return;
+  if (!bf.date || !bfOpen(bf.date)) return bfFlash(bf.date ? t.late : t.need.date);
+  if (bf.people.some(p => !dishById(p.dish))) return bfFlash(t.need.dish);
+  if (bf.people.some(p => visibleOpts(dishById(p.dish), p.opts).some(o => !p.opts[o.id]))) return bfFlash(t.need.opt);
+  if (!bf.time) return bfFlash(t.need.time);
+  bf.name = (document.getElementById("bfName") || {}).value?.trim() || bf.name.trim();
+  if (!bf.name || !bf.room) return bfFlash(t.need.you);
+
+  const items = bf.people.map(p => {
+    const dish = dishById(p.dish), opts = Object.fromEntries(visibleOpts(dish, p.opts).map(o => [o.id, p.opts[o.id]]));
+    return { dish: dish.id, dishName: dish.name.es, opts: optsText(dish, opts, true), optIds: Object.entries(opts).map(([k, v]) => k + "=" + v).join(";") };
+  });
+  const payload = { action: "bf_save", token: bfToken(), id: bf.editing || "", date: bf.date, time: bf.time, room: bf.room, name: bf.name, items };
+  bf.busy = true; bf.msg = null; renderBf();
+  try {
+    const r = await bfApi(payload);
+    bf.busy = false;
+    if (!r.ok) return bfFlash(r.error === "late" || r.error === "locked" ? t.late : t.err);
+    bf.last = { ...payload, id: r.id, updated: !!bf.editing };
+    order.name = bf.name; order.room = bf.room; saveOrder();
+    bfReset(); bf.view = "done";
+    renderBf();
+    document.getElementById("s-bfast").scrollIntoView({ behavior: "smooth", block: "start" });
+    loadMine();
+  } catch (_) { bf.busy = false; bfFlash(t.err); }
+}
+
+function bfEdit(id) {
+  const o = bf.orders.find(x => x.id === id) || (bf.last && bf.last.id === id ? bf.last : null);
+  if (!o || !bfOpen(o.date)) return;
+  bf.view = "form"; bf.editing = id; bf.date = o.date; bf.time = o.time; bf.room = o.room; bf.name = o.name; bf.msg = null;
+  bf.people = o.items.map(it => ({ dish: it.dish, opts: parseOpts(it.optIds) }));
+  renderBf();
+  document.getElementById("s-bfast").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+async function bfCancel(id) {
+  const t = bt();
+  if (!confirm(t.cancelQ)) return;
+  try {
+    const r = await bfApi({ action: "bf_cancel", token: bfToken(), id });
+    if (!r.ok) return bfFlash(r.error === "locked" ? t.late : t.err);
+    bf.orders = bf.orders.filter(o => o.id !== id);
+    try { localStorage.setItem("cb-bf-orders", JSON.stringify(bf.orders)); } catch (_) {}
+    bfFlash(t.cancelled, true);
+  } catch (_) { bfFlash(t.err); }
+}
+
+document.addEventListener("click", e => {
+  const g = sel => e.target.closest(sel);
+  let el;
+  if ((el = g("[data-bfdate]"))) { bf.date = el.dataset.bfdate; bf.msg = null; return renderBf(); }
+  if ((el = g("[data-bftime]"))) { bf.time = el.dataset.bftime; bf.msg = null; return renderBf(); }
+  if ((el = g("[data-bfdish]"))) {
+    const [pi, id] = el.dataset.bfdish.split("|"), p = bf.people[+pi];
+    if (p.dish !== id) { p.dish = id; p.opts = {}; }
+    bf.msg = null; return renderBf();
+  }
+  if ((el = g("[data-bfopt]"))) {
+    const [pi, oid, cid] = el.dataset.bfopt.split("|"), p = bf.people[+pi];
+    p.opts[oid] = cid;
+    const keep = visibleOpts(dishById(p.dish), p.opts).map(o => o.id);
+    Object.keys(p.opts).forEach(k => { if (!keep.includes(k)) delete p.opts[k]; });
+    bf.msg = null; return renderBf();
+  }
+  if (g("[data-bfadd]")) { if (bf.people.length < BREAKFAST.maxPeople) bf.people.push({ dish: "", opts: {} }); return renderBf(); }
+  if ((el = g("[data-bfdel]"))) { bf.people.splice(+el.dataset.bfdel, 1); return renderBf(); }
+  if (g("#bfSend")) return bfSend();
+  if (g("#bfDiscard")) { bfReset(); return renderBf(); }
+  if (g("[data-bfnew]")) { bfReset(); return renderBf(); }
+  if ((el = g("[data-bfedit]"))) return bfEdit(el.dataset.bfedit);
+  if ((el = g("[data-bfcancel]"))) return bfCancel(el.dataset.bfcancel);
+});
+document.addEventListener("input", e => { if (e.target.id === "bfName") bf.name = e.target.value; });
+document.addEventListener("change", e => { if (e.target.id === "bfRoom") bf.room = e.target.value; });
+
 (function init() {
   let saved = null;
   try { saved = localStorage.getItem("cb-lang"); } catch (_) {}
@@ -924,6 +1387,7 @@ document.addEventListener("input", e => { if (e.target.id === "fName") { order.n
   if (T.es.nav[h]) current = h;
   render();
   loadFridge();
+  if (current === "bfast") loadMine();
 })();
 </script>
 </body>
